@@ -1,0 +1,16 @@
+{
+  "name": "cacao-connect",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@stellar/freighter-api": "^2.0.0",
+    "@stellar/stellar-sdk": "^11.3.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

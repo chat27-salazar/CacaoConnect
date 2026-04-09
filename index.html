@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CacaoConnect | Decentralized Cocoa Trade</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #fdfaf7; }
+        .cacao-gradient { background: linear-gradient(135deg, #3d1d11 0%, #633221 100%); }
+    </style>
+</head>
+<body class="text-gray-800 font-sans">
+
+    <nav class="flex justify-between items-center p-6 bg-white shadow-sm">
+        <div class="flex items-center space-x-2">
+            <span class="text-2xl">🍫</span>
+            <h1 class="text-xl font-bold tracking-tight text-amber-900">CacaoConnect</h1>
+        </div>
+        <button id="connect-wallet" class="bg-amber-700 hover:bg-amber-800 text-white px-6 py-2 rounded-full font-medium transition-all shadow-md">
+            Connect Wallet
+        </button>
+    </nav>
+
+    <main class="max-w-4xl mx-auto mt-12 px-4">
+        <div class="cacao-gradient rounded-3xl p-8 text-white shadow-xl mb-8">
+            <h2 class="text-3xl font-bold mb-2">Secure Your Harvest</h2>
+            <p class="opacity-90 mb-6">Trustless escrow for the global cocoa supply chain.</p>
+            <div id="status" class="inline-block bg-white/10 backdrop-blur-md px-4 py-2 rounded-lg text-sm border border-white/20">
+                Status: Not Connected
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-orange-100">
+                <h3 class="text-lg font-bold text-amber-900 mb-4 flex items-center">
+                    <span class="mr-2">🚚</span> Confirm Delivery
+                </h3>
+                <p class="text-sm text-gray-500 mb-6">Enter the farmer's address to release the locked funds from the smart contract.</p>
+                
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-gray-400 mb-1">Farmer Address</label>
+                        <input type="text" id="farmer-address" placeholder="G..." class="w-full p-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-amber-500 outline-none transition-all">
+                    </div>
+                    <button id="release-btn" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-xl transition-all">
+                        Release Funds
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-amber-50 p-8 rounded-3xl border border-amber-100">
+                <h3 class="text-lg font-bold text-amber-900 mb-4">Contract Details</h3>
+                <div class="space-y-4 text-sm">
+                    <div class="flex justify-between border-b border-amber-200 pb-2">
+                        <span class="text-gray-600">Network</span>
+                        <span class="font-mono font-bold text-amber-700">Testnet</span>
+                    </div>
+                    <div class="flex justify-between border-b border-amber-200 pb-2">
+                        <span class="text-gray-600">Contract ID</span>
+                        <span class="font-mono text-xs overflow-hidden text-ellipsis ml-4">CABK...VJQLK</span>
+                    </div>
+                    <div class="mt-4 p-4 bg-white/50 rounded-xl italic text-xs text-amber-800">
+                        "Your transaction is secured by the Soroban Smart Contract, ensuring payment is only released upon physical delivery confirmation."
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-20 py-8 text-center text-gray-400 text-xs uppercase tracking-widest">
+        Built for Web3 Stellar Bootcamp • 2026
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
